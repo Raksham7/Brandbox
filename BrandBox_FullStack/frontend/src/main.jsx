@@ -1,0 +1,1 @@
+import React from 'react';import ReactDOM from 'react-dom/client';import './index.css';function App(){return <div style={{padding:24}}><h1>BB - BrandBox</h1></div>}ReactDOM.createRoot(document.getElementById('root')).render(<App/>);
